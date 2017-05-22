@@ -38,5 +38,5 @@ Uses of a REST web service backend for Citizen Engagement already implemented.
 * User ngTagsInput directive
 
 # Documentation
-* Really simple and from the beginning of development are available in doc/mockups
+* Really simple and from the beginning of development mockups are available in doc/mockups
 * For more information read the README.md file

@@ -36,3 +36,7 @@ Uses of a REST web service backend for Citizen Engagement already implemented.
 * Uses Leaflet JavaScript library
 * Uses ui-router, ui-boootstrap
 * User ngTagsInput directive
+
+# Documentation
+* Really simple and from the beginning of development are available in doc/mockups
+* For more information read the README.md file
